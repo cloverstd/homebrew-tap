@@ -1,0 +1,30 @@
+name: Homebrew
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-26-intel
+    timeout-minutes: 10
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_INSTALL_CLEANUP: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install and test the checked-out formula
+        run: |
+          set -euo pipefail
+          ruby -c tcping-go.rb
+          tap="$(brew --repository)/Library/Taps/cloverstd/homebrew-tap"
+          mkdir -p "$(dirname "$tap")"
+          ln -s "$GITHUB_WORKSPACE" "$tap"
+          brew install cloverstd/tap/tcping-go
+          brew test cloverstd/tap/tcping-go
