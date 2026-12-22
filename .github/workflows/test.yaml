@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   install:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     timeout-minutes: 10
     env:
       HOMEBREW_NO_AUTO_UPDATE: '1'
