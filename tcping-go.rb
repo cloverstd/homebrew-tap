@@ -1,28 +1,28 @@
 class TcpingGo < Formula
   desc "Measure TCP connection and HTTP response times"
   homepage "https://github.com/cloverstd/tcping"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/cloverstd/tcping/releases/download/v0.3.0/tcping-darwin-arm64-v0.3.0.tar.gz"
-      sha256 "73ab89a992629fe591bc4c123a8316483908e2b53af15735d04439f19af346cf"
+      url "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-darwin-arm64-v0.3.1.tar.gz"
+      sha256 "574b068d07361c49c8909d94af827e03b37524c4e96286cdc33f42b4ea9eda49"
     end
     on_intel do
-      url "https://github.com/cloverstd/tcping/releases/download/v0.3.0/tcping-darwin-amd64-v0.3.0.tar.gz"
-      sha256 "4bd054543bd1eabb43ab99169aa35f0ce0663c9a4815596786b1286a4154a226"
+      url "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-darwin-amd64-v0.3.1.tar.gz"
+      sha256 "6c48b77c1d51a4701e400ca28f89bea7c93002cd4350ca7faa527ebd4d8eca60"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cloverstd/tcping/releases/download/v0.3.0/tcping-linux-arm64-v0.3.0.tar.gz"
-      sha256 "3a0145d9d798a8ac7e7d7deffc739bf82656a6f3b72bfa5e4c8f6301b3d1e922"
+      url "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-linux-arm64-v0.3.1.tar.gz"
+      sha256 "f7d4296c589a8fcda4a6311ffdc8bd74298d2d762e33a3057aca572120dab894"
     end
     on_intel do
-      url "https://github.com/cloverstd/tcping/releases/download/v0.3.0/tcping-linux-amd64-v0.3.0.tar.gz"
-      sha256 "3bf9b0f015662bb6d46b2ac1d8c74643f10805fd67f4f0a930603791f24713e9"
+      url "https://github.com/cloverstd/tcping/releases/download/v0.3.1/tcping-linux-amd64-v0.3.1.tar.gz"
+      sha256 "6c7143eb502bd75c70ee78ad72024267a8f413b85d7a93b41080213d3867cb01"
     end
   end
 
